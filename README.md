@@ -46,29 +46,3 @@ This tool automatically detects available Python launchers, verifies Nuitka inst
 8. Monitor build progress in the output panel.
 
 The tool will automatically try available Python launchers (`py`, `python`, `python3`) until a successful build is produced.
-
-
-## Requirements
-
-- Python 3.8 or newer
-- Tkinter (included with most Python installations)
-- Nuitka (can be installed automatically from the GUI)
-
-### Windows
-At least one of the following must be available:
-- `py`
-- `python`
-- `python3`
-
-### Linux / macOS
-- `python3` recommended
-
----
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/yourname/nuitka-builder-gui.git
-cd nuitka-builder-gui
